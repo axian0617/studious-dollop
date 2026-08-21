@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Xi'an East Station Architecture QA</title>
+    <style>
+      * { box-sizing: border-box; }
+      body {
+        margin: 0;
+        width: 100vw;
+        height: 100vh;
+        overflow: hidden;
+        background: #02070a;
+        color: #dff;
+        font: 13px system-ui, sans-serif;
+      }
+      main {
+        width: 100%;
+        height: 100%;
+        display: grid;
+        grid-template-columns: 1fr 1.35fr;
+        gap: 8px;
+        padding: 8px;
+      }
+      figure {
+        margin: 0;
+        min-width: 0;
+        display: grid;
+        grid-template-rows: 30px minmax(0, 1fr);
+        border: 1px solid rgba(65, 249, 178, .38);
+        background: #031219;
+      }
+      figcaption {
+        display: flex;
+        align-items: center;
+        padding: 0 10px;
+        color: #72ffd0;
+        letter-spacing: .08em;
+      }
+      img {
+        display: block;
+        width: 100%;
+        height: 100%;
+        object-fit: contain;
+        object-position: center;
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <figure>
+        <figcaption>官方结构参考：正立面 / 三段式站房</figcaption>
+        <img src="/assets/xian-east-station-official.png" alt="Xi'an East Station official structure reference" />
+      </figure>
+      <figure>
+        <figcaption>当前页面：四分之三侧面俯瞰 / 真实结构3D骨架</figcaption>
+        <img src="/assets/implementation-three-quarter-skeleton-v7-1920x1080.png" alt="Current dashboard implementation" />
+      </figure>
+    </main>
+  </body>
+</html>

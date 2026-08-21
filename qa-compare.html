@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Design QA Comparison</title>
+    <style>
+      * { box-sizing: border-box; }
+      body { margin: 0; background: #02070a; color: #dff; font: 13px system-ui, sans-serif; }
+      main { width: 100vw; height: 100vh; display: grid; grid-template-columns: 1fr 1fr; gap: 8px; padding: 8px; }
+      figure { margin: 0; min-width: 0; display: grid; grid-template-rows: 28px minmax(0, 1fr); border: 1px solid #1c806e; background: #031219; }
+      figcaption { display: flex; align-items: center; padding: 0 10px; color: #55efc4; letter-spacing: .12em; }
+      img { width: 100%; height: 100%; display: block; object-fit: contain; object-position: center top; }
+    </style>
+  </head>
+  <body>
+    <main>
+      <figure><figcaption>REFERENCE · 1672 × 941</figcaption><img src="/assets/reference-dashboard.png" alt="Reference" /></figure>
+      <figure><figcaption>IMPLEMENTATION · RESPONSIVE FIT</figcaption><img src="/assets/implementation-responsive-final.png" alt="Implementation" /></figure>
+    </main>
+  </body>
+</html>

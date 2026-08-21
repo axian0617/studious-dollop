@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>简洁指挥中心视觉对照</title>
+    <style>
+      * { box-sizing: border-box; }
+      body { margin: 0; background: #02070a; color: #dff; font: 13px system-ui, sans-serif; }
+      main { width: 100vw; height: 100vh; display: flex; gap: 8px; padding: 8px; }
+      figure { margin: 0; width: calc(50% - 4px); height: 100%; display: flex; flex-direction: column; border: 1px solid #1c806e; background: #031219; }
+      figcaption { display: flex; align-items: center; padding: 0 10px; color: #55efc4; letter-spacing: .1em; }
+      img { width: 100%; height: calc(100% - 28px); display: block; object-fit: contain; object-position: center top; }
+    </style>
+  </head>
+  <body>
+    <main>
+      <figure><figcaption>参考图 · 内容与大屏构图</figcaption><img src="/assets/reference-dashboard.png" alt="原始参考图" /></figure>
+      <figure><figcaption>重画版本 · 简洁指挥中心</figcaption><img src="/assets/implementation-clean-command-center-v11-final.png" alt="重画后的实现" /></figure>
+    </main>
+  </body>
+</html>
